@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sehati Bethaka - Your Ultimate Mobile Health Companion</title>
+    <meta name="description" content="Manage your health, scan NFC medical cards, compete in daily step challenges, consult our AI health assistant, and keep track of screenings with Sehati Bethaka.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="Sehati Bethaka Logo" class="logo-img">
+                <div class="logo-text">Sehati <span>Bethaka</span></div>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="/privacy-policy-site/index.html" class="nav-link" target="_blank">Privacy Policy</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="#download" class="btn btn-primary btn-sm">Get the App</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">✨</span>
+                    <span class="badge-text">Next-Gen Digital Healthcare</span>
+                </div>
+                <h1>Your Health, Secured in a <span>Card</span></h1>
+                <p class="hero-subtitle">
+                    Seamlessly integrate NFC health cards, tracking, and AI-powered support. Take control of your daily activity, monitor screenings, and connect with a virtual health advisor.
+                </p>
+                <div class="hero-actions">
+                    <a href="#download" class="btn btn-primary">Download Now</a>
+                    <a href="#features" class="btn btn-secondary">Explore Features</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-num">NFC</div>
+                        <div class="stat-label">Emergency Card</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">AI</div>
+                        <div class="stat-label">Health Assistant</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-label">Data Privacy</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="mockup-wrapper float-animation">
+                    <!-- Standard Glassmorphic Frame for Mobile Mockup -->
+                    <div class="phone-frame">
+                        <div class="phone-speaker"></div>
+                        <div class="phone-screen">
+                            <!-- User will replace this image in assets/images/screenshots/hero_mockup.png -->
+                            <img src="assets/images/screenshots/hero_mockup.png" alt="Sehati Bethaka Dashboard Mockup" class="mockup-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22600%22 viewBox=%220 0 300 600%22><rect width=%22100%%22 height=%22100%%22 fill=%22%2316222f%22/><text x=%2250%%22 y=%2250%%22 font-family=%22Arial%22 font-size=%2214%22 fill=%22%234a90e2%22 text-anchor=%22middle%22>Dashboard Mockup<tspan x=%2250%%22 dy=%2220%22 font-size=%2211%22 fill=%22%23666%22>(Replace with hero_mockup.png)</tspan></text></svg>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-header">
+            <h2 class="section-title">Revolutionary <span>Features</span></h2>
+            <p class="section-subtitle">Empowering your health choices through interactive tools, secure data systems, and smart tech.</p>
+        </div>
+
+        <div class="features-container">
+            <!-- Feature 1: NFC Emergency Health Card -->
+            <div class="feature-card fade-in-section">
+                <div class="feature-content-wrapper">
+                    <div class="feature-text">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <h3>NFC Emergency Health Card</h3>
+                        <p class="feature-desc">
+                            Program and carry your essential medical details on a physical NFC card. In emergency situations, first responders can instantly scan your card to access critical info like blood type, drug allergies, and key emergency contacts—no internet connection required.
+                        </p>
+                        <div class="feature-badge-list">
+                            <span class="f-badge">Offline Access</span>
+                            <span class="f-badge">Instant Scan</span>
+                            <span class="f-badge">First Responder Ready</span>
+                        </div>
+                    </div>
+                    <div class="feature-mockup">
+                        <div class="screenshot-box">
+                            <img src="assets/images/screenshots/nfc_feature.png" alt="NFC Emergency Feature Screenshot" class="screenshot-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22520%22 viewBox=%220 0 260 520%22><rect width=%22100%%22 height=%22100%%22 fill=%22%23111c26%22/><text x=%2250%%22 y=%2250%%22 font-family=%22Arial%22 font-size=%2212%22 fill=%22%234a90e2%22 text-anchor=%22middle%22>NFC Screen Mockup<tspan x=%2250%%22 dy=%2220%22 font-size=%2210%22 fill=%22%23666%22>(nfc_feature.png)</tspan></text></svg>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 2: Daily Challenges & Step Counter -->
+            <div class="feature-card fade-in-section alt-row">
+                <div class="feature-content-wrapper">
+                    <div class="feature-text">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                            </svg>
+                        </div>
+                        <h3>Daily Challenges & Step Counter</h3>
+                        <p class="feature-desc">
+                            Stay active and reach your physical fitness goals using our built-in pedometer step counter. Take part in daily health challenges designed to make fitness fun and keep you motivated on your journey to wellness.
+                        </p>
+                        <div class="feature-badge-list">
+                            <span class="f-badge">Pedometer Sync</span>
+                            <span class="f-badge">Daily Targets</span>
+                            <span class="f-badge">Activity Log</span>
+                        </div>
+                    </div>
+                    <div class="feature-mockup">
+                        <div class="screenshot-box">
+                            <img src="assets/images/screenshots/challenges_feature.png" alt="Daily Challenges Feature Screenshot" class="screenshot-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22520%22 viewBox=%220 0 260 520%22><rect width=%22100%%22 height=%22100%%22 fill=%22%23111c26%22/><text x=%2250%%22 y=%2250%%22 font-family=%22Arial%22 font-size=%2212%22 fill=%22%234a90e2%22 text-anchor=%22middle%22>Fitness & Challenges Mockup<tspan x=%2250%%22 dy=%2220%22 font-size=%2210%22 fill=%22%23666%22>(challenges_feature.png)</tspan></text></svg>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 3: AI Chat Doctor Assistant -->
+            <div class="feature-card fade-in-section">
+                <div class="feature-content-wrapper">
+                    <div class="feature-text">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>AI Chat Doctor Advisor</h3>
+                        <p class="feature-desc">
+                            Get answers to medical queries and symptoms immediately using our integrated Gemini AI chat. The smart helper helps you understand symptoms, reviews medical questions, and outputs educational recommendations anytime, anywhere.
+                        </p>
+                        <div class="feature-badge-list">
+                            <span class="f-badge">AI Powered</span>
+                            <span class="f-badge">24/7 Availability</span>
+                            <span class="f-badge">Educational Insights</span>
+                        </div>
+                    </div>
+                    <div class="feature-mockup">
+                        <div class="screenshot-box">
+                            <img src="assets/images/screenshots/ai_chat_feature.png" alt="AI Chat Doctor Feature Screenshot" class="screenshot-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22520%22 viewBox=%220 0 260 520%22><rect width=%22100%%22 height=%22100%%22 fill=%22%23111c26%22/><text x=%2250%%22 y=%2250%%22 font-family=%22Arial%22 font-size=%2212%22 fill=%22%234a90e2%22 text-anchor=%22middle%22>AI Chat Mockup<tspan x=%2250%%22 dy=%2220%22 font-size=%2210%22 fill=%22%23666%22>(ai_chat_feature.png)</tspan></text></svg>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 4: Health Quizzes & Spin Wheel -->
+            <div class="feature-card fade-in-section alt-row">
+                <div class="feature-content-wrapper">
+                    <div class="feature-text">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 16v-4"></path>
+                                <path d="M12 8h.01"></path>
+                            </svg>
+                        </div>
+                        <h3>Health Quizzes & Spin Wheel</h3>
+                        <p class="feature-desc">
+                            Expand your health literacy with engaging quizzes on nutrition, wellness, and preventative care. Spin the wheel to receive daily challenges, habits to build, or rewards that keep your health targets exciting and rewarding.
+                        </p>
+                        <div class="feature-badge-list">
+                            <span class="f-badge">Fun Learning</span>
+                            <span class="f-badge">Spin Wheel Rewards</span>
+                            <span class="f-badge">Interactive Quizzes</span>
+                        </div>
+                    </div>
+                    <div class="feature-mockup">
+                        <div class="screenshot-box">
+                            <img src="assets/images/screenshots/quiz_feature.png" alt="Health Quizzes Feature Screenshot" class="screenshot-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22520%22 viewBox=%220 0 260 520%22><rect width=%22100%%22 height=%22100%%22 fill=%22%23111c26%22/><text x=%2250%%22 y=%2250%%22 font-family=%22Arial%22 font-size=%2212%22 fill=%22%234a90e2%22 text-anchor=%22middle%22>Quizzes & Wheel Mockup<tspan x=%2250%%22 dy=%2220%22 font-size=%2210%22 fill=%22%23666%22>(quiz_feature.png)</tspan></text></svg>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 5: Medical Tips & Screenings -->
+            <div class="feature-card fade-in-section">
+                <div class="feature-content-wrapper">
+                    <div class="feature-text">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                            </svg>
+                        </div>
+                        <h3>Medical Tips & Preventative Screenings</h3>
+                        <p class="feature-desc">
+                            Stay ahead of health problems with customized suggestions and screening tracking. Get schedules for HbA1c tests, vaccination programs, and general preventative clinical exams tailored to your demographic and age group.
+                        </p>
+                        <div class="feature-badge-list">
+                            <span class="f-badge">Personalized Plans</span>
+                            <span class="f-badge">Demographic Tracking</span>
+                            <span class="f-badge">Preventative Tips</span>
+                        </div>
+                    </div>
+                    <div class="feature-mockup">
+                        <div class="screenshot-box">
+                            <img src="assets/images/screenshots/tips_feature.png" alt="Medical Tips Feature Screenshot" class="screenshot-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22520%22 viewBox=%220 0 260 520%22><rect width=%22100%%22 height=%22100%%22 fill=%22%23111c26%22/><text x=%2250%%22 y=%2250%%22 font-family=%22Arial%22 font-size=%2212%22 fill=%22%234a90e2%22 text-anchor=%22middle%22>Tips & Screenings Mockup<tspan x=%2250%%22 dy=%2220%22 font-size=%2210%22 fill=%22%23666%22>(tips_feature.png)</tspan></text></svg>'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Download CTA Section -->
+    <section id="download" class="download-section">
+        <div class="download-container">
+            <div class="download-bg-circle"></div>
+            <div class="download-content">
+                <h2>Take Control of Your Health Journey Today</h2>
+                <p>Download Sehati Bethaka and experience the peace of mind that comes with a smart emergency card, daily challenges, and AI medical insights right in your pocket.</p>
+                <div class="download-badges">
+                    <a href="#" class="store-btn">
+                        <span class="store-icon"></span>
+                        <div class="store-text">
+                            <span class="store-sub">Download on the</span>
+                            <span class="store-main">App Store</span>
+                        </div>
+                    </a>
+                    <a href="#" class="store-btn">
+                        <span class="store-icon">🤖</span>
+                        <div class="store-text">
+                            <span class="store-sub">GET IT ON</span>
+                            <span class="store-main">Google Play</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="assets/images/logo.png" alt="Sehati Bethaka Logo" class="logo-img">
+                    <div class="logo-text">Sehati <span>Bethaka</span></div>
+                </a>
+                <p class="footer-desc">Empowering individuals with smart health tools, NFC medical identity, and intelligent AI advisory.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="/privacy-policy-site/index.html" target="_blank">Privacy Policy</a></li>
+                    <li><a href="mailto:draibrain.team@gmail.com">Contact Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sehati Bethaka. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
